@@ -1,0 +1,129 @@
+{
+  "generator": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "segmentation_model": "CIDAS/clipseg-rd64-refined",
+  "settings": {
+    "num_inference_steps": 30,
+    "guidance_scale": 8.0,
+    "strength": 0.99
+  },
+  "negative_prompt": "blurry, low quality, distorted, cartoon, text, watermark",
+  "resolution": "generated at 1024x768, saved at 640x480",
+  "seg_threshold": 0.4,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "diffusers": "0.43.0",
+    "transformers": "5.25.1"
+  },
+  "images": [
+    {
+      "file": "coco_000000072813_hallucinated.jpg",
+      "image_id": 72813,
+      "ann_id": 9092,
+      "box": null,
+      "type": "object_swap",
+      "seed": 11,
+      "prompt": "a red fox lying on a bed, photo",
+      "object": "a fox"
+    },
+    {
+      "file": "coco_000000501523_hallucinated.jpg",
+      "image_id": 501523,
+      "ann_id": 46767,
+      "box": null,
+      "type": "object_swap",
+      "seed": 12,
+      "prompt": "a white rabbit sitting inside a bathroom sink, photo",
+      "object": "a rabbit"
+    },
+    {
+      "file": "coco_000000387383_hallucinated.jpg",
+      "image_id": 387383,
+      "ann_id": 47515,
+      "box": null,
+      "type": "object_swap",
+      "seed": 13,
+      "prompt": "a small tiger cub sitting on a blue blanket, photo",
+      "object": "a tiger cub"
+    },
+    {
+      "file": "coco_000000289393_hallucinated.jpg",
+      "image_id": 289393,
+      "ann_id": 1408605,
+      "box": null,
+      "type": "object_swap",
+      "seed": 103,
+      "prompt": "a grey plastic toy elephant with a trunk, standing on a table, photo",
+      "object": "a toy elephant"
+    },
+    {
+      "file": "coco_000000543043_hallucinated.jpg",
+      "image_id": 543043,
+      "ann_id": 135138,
+      "box": null,
+      "type": "attribute_change",
+      "seed": 15,
+      "prompt": "a bright blue sports car parked on gravel, photo",
+      "object": "a car"
+    },
+    {
+      "file": "coco_000000100283_hallucinated.jpg",
+      "image_id": 100283,
+      "ann_id": 269623,
+      "box": null,
+      "type": "attribute_change",
+      "seed": 203,
+      "prompt": "a round blue road sign with a white arrow, photo",
+      "object": "a road sign"
+    },
+    {
+      "file": "coco_000000429598_hallucinated.jpg",
+      "image_id": 429598,
+      "ann_id": 331603,
+      "box": null,
+      "type": "attribute_change",
+      "seed": 17,
+      "prompt": "a pink retro refrigerator in a kitchen, photo",
+      "object": "a refrigerator"
+    },
+    {
+      "file": "coco_000000069795_hallucinated.jpg",
+      "image_id": 69795,
+      "ann_id": 20365,
+      "box": null,
+      "type": "attribute_change",
+      "seed": 18,
+      "prompt": "a bunch of yellow sunflowers in a flower pot, photo",
+      "object": "sunflowers"
+    },
+    {
+      "file": "coco_000000232088_hallucinated.jpg",
+      "image_id": 232088,
+      "ann_id": null,
+      "box": [
+        60,
+        300,
+        330,
+        470
+      ],
+      "type": "object_added",
+      "seed": 19,
+      "prompt": "a golden retriever dog lying on the carpet, photo",
+      "object": "a dog"
+    },
+    {
+      "file": "coco_000000190648_hallucinated.jpg",
+      "image_id": 190648,
+      "ann_id": null,
+      "box": [
+        250,
+        250,
+        470,
+        400
+      ],
+      "type": "object_added",
+      "seed": 201,
+      "prompt": "a ginger cat sitting on a bed, photo",
+      "object": "a cat"
+    }
+  ]
+}

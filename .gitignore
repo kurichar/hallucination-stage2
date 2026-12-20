@@ -1,0 +1,14 @@
+.venv/
+data/
+__pycache__/
+.ipynb_checkpoints/
+notebook_src.py
+# leftovers from two edits that were dropped (bench 453584, train 440617)
+images/**/*453584*
+images/**/*440617*
+# files from parts that were removed from the notebook (kept on disk only)
+images/masks/
+images/questionnaire_set/
+results/answer_key.csv
+results/per_image_report.md
+results/fig_threshold_sensitivity.png
